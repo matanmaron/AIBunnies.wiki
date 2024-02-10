@@ -5,7 +5,7 @@ Carrot Pinching is an engaging stealth game developed by indie game developer Ma
 # **Gameplay**
 In Carrot Pinching, players navigate through the farmer's garden, strategically avoiding the farmer and other obstacles while collecting carrots. The primary objective is to gather all carrots as possible without alerting the farmer to the bunny's presence.
 
-# **Features**:
+# **Features**
 Stealth Mechanics: Players must use stealth and cunning to outmaneuver the farmer and evade detection. Hiding behind objects and staying out of sight are crucial for success.
 Advanced AI Enemy: The farmer in the game is equipped with advanced AI algorithms, making his behavior unpredictable and challenging to anticipate.
 Interactive Environment: The game world is richly detailed and interactive, with various objects and terrain features that can be used to the player's advantage.
