@@ -32,9 +32,9 @@ Carrot Pinching stands as a testament to Matan Maron's talent and creativity in 
 
 **References**
 
-> Maron, Matan. (2021). "Carrot Pinching."
-> https://matanmaron.itch.io/carrot-pinching
-> https://matanmaron.wixsite.com/home
+Maron, Matan. (2021). "Carrot Pinching."
+https://matanmaron.itch.io/carrot-pinching
+https://matanmaron.wixsite.com/home
 
 
 **Category**
