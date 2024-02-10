@@ -32,23 +32,21 @@ Carrot Pinching stands as a testament to Matan Maron's talent and creativity in 
 
 **References**
 
-Maron, Matan. (2021). "Carrot Pinching."
-
-https://matanmaron.itch.io/carrot-pinching
-
+Maron, Matan. (2021). "Carrot Pinching." | 
+https://matanmaron.itch.io/carrot-pinching | 
 https://matanmaron.wixsite.com/home
 
 
 **Category**
 
-Video Games
-Unity (game engine)
+Video Games | 
+Unity (game engine) | 
 Stealth Games
 
 
 **See Also**
 
-Stealth game
-Unity (game engine)
+Stealth game | 
+Unity (game engine) | 
 Matan Maron
 
