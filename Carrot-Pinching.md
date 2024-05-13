@@ -2,7 +2,7 @@
 https://matanmaron.itch.io/carrot-pinching
 
 # **Carrot Pinching**
-![image](https://github.com/matanmaron/AIBunnies/assets/38442407/072f2275-ff33-4768-bb4e-3b2c281d09c3)
+[![image](https://github.com/matanmaron/AIBunnies/blob/main/Assets/CarrotPinching.jpg)](https://youtu.be/YqLXburyqAs)
 
 Carrot Pinching is an engaging stealth game developed by indie game developer Matan Maron using the Unity game engine. In this unique game, players assume the role of a mischievous bunny attempting to steal carrots from a vigilant farmer's garden without getting caught. The game features advanced AI, immersive gameplay mechanics, and simple yet charming visuals that appeal to players of all ages.
 
